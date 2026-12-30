@@ -2,6 +2,32 @@
 
 Everything that changed in each version, newest first.
 
+## [0.6.1] - 2026-12-30 - The snow we knew
+
+Snow is back to the style of the first versions, with smoother edges, and your arms are now human sized.
+
+### Changed
+- Snow has its original look again: white, smooth and simple. Throwing, footprints and tire tracks are still here.
+- The snow pusher and the snow blower are held closer to your body.
+
+### Fixed
+- Your arms are no longer far too long with the snow pusher and the snow blower: they now have human proportions and bent elbows.
+- The edges of cut snow and the patches of sand no longer look pixelated.
+
+## [0.6.0] - 2026-12-30 - Fluffy snow
+
+Snow is soft again, and now softer than ever.
+
+### Changed
+- Fluffy snow: a soft, matte surface, rounded edges, gentle shadows and much less sparkle.
+- What leaves your shovel breaks up into powder in the air, and the flakes are soft tufts instead of hard little balls.
+- The snow pusher and the snow blower are held with two full arms, from shoulder to glove.
+
+### Fixed
+- Your arms no longer come away from your body when you move the camera while holding the push shovel.
+- The push shovel no longer shakes while you walk.
+- Lost people, treasures and things to gather no longer appear right up against trees, where they were hard to interact with.
+
 ## [0.5.0] - 2026-12-30 - Good reputation
 
 Snow that looks better and is more fun to clear, a single map for the whole mountain range, a crew that helps each other out and customers who leave ratings.

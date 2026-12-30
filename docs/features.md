@@ -15,11 +15,11 @@ Uma seção por feature, em português e inglês. É daqui que saem os posts e s
 
 ## Neve que cede de verdade | Snow that really gives way
 
-**PT:** Cada golpe deixa marca. A borda esfarela, o buraco desmorona e o torrão voa da pá para a caçamba.
+**PT:** Neve fofa e macia, que guarda a marca de cada golpe. O que sai da pá se desfaz em pó no ar.
 
-**EN:** Every scoop leaves a mark. Edges crumble, holes cave in and clumps fly from your shovel to the dumpster.
+**EN:** Soft, fluffy snow that keeps the mark of every scoop. What leaves your shovel breaks up into powder in the air.
 
-- Versão: 0.5.0
+- Versão: 0.6.0
 - Imagens: falta
 - Vídeo: falta
 - Ideia de post: plano fechado, sem música, só o som da neve.

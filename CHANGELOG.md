@@ -2,6 +2,32 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.6.1] - 2026-12-30 - A neve de antes
+
+A neve voltou ao estilo das primeiras versões, com bordas mais lisas, e os braços ganharam tamanho de gente.
+
+### Mudou
+- A neve voltou ao visual original: branca, lisa e simples. O arremesso, as pegadas e as marcas de pneu continuam.
+- O empurrador e a fresa de neve ficam mais perto do corpo.
+
+### Corrigido
+- Os braços não ficam mais compridos demais com o empurrador e a fresa de neve: agora têm medidas de gente e cotovelo dobrado.
+- As bordas da neve cortada e as manchas de areia não parecem mais pixeladas.
+
+## [0.6.0] - 2026-12-30 - Neve fofa
+
+A neve voltou a ser macia, e agora mais do que nunca.
+
+### Mudou
+- Neve fofa: superfície macia e fosca, bordas arredondadas, sombras suaves e muito menos brilho.
+- O que sai da pá se desfaz em pó no ar, e os flocos são tufos macios em vez de bolinhas duras.
+- O empurrador e a fresa de neve são segurados com dois braços completos, do ombro à luva.
+
+### Corrigido
+- Os braços não se soltam mais do corpo quando você mexe a câmera com a pá de empurrar.
+- A pá de empurrar não treme mais enquanto você anda.
+- Pessoas perdidas, tesouros e coisas para colher não aparecem mais colados em árvores, onde era difícil interagir.
+
 ## [0.5.0] - 2026-12-30 - Boa fama
 
 Neve mais bonita e gostosa de tirar, um mapa só para a serra inteira, uma equipe que se ajuda e clientes que dão nota.
