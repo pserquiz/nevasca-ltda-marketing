@@ -1,0 +1,114 @@
+# What's new in Snowfall Inc.
+
+Everything that changed in each version, newest first.
+
+## [0.5.0] - 2026-12-30 - Good reputation
+
+Snow that looks better and is more fun to clear, a single map for the whole mountain range, a crew that helps each other out and customers who leave ratings.
+
+### New
+- New snow: texture, sparkle, crumbling edges, layered walls and holes that cave in as you dig.
+- Snow moves: clumps fly from your shovel to the dumpster, snow rolls up in front of the blade, the snow blower throws a jet, and boots and tires leave tracks.
+- A circle on the snow shows what your tool is about to remove.
+- Reputation app: customer reviews, how each person feels about you and your contest with Gelo Fino in every town. Your average rating changes contract prices by up to 10%.
+- Requests from locals on screen, with a progress bar and a reminder when it is time to go back and deliver.
+- Your crew asks for help when a job is too much. Whoever is free first goes: a coworker or you.
+- You can call someone from the crew to help with your own contract.
+- The crew chases Gelo Fino's saboteurs if you don't get there first.
+- Your properties on the compass and the map, and your crew on the map, with what each person is doing.
+- Godot and font licenses in the credits.
+
+### Changed
+- There is now a single map, with mouse wheel zoom. You can mark any spot or follow someone from your crew.
+- Mountain missions show how much is left, for example 2/6.
+
+### Fixed
+- The ladder now rests against the house.
+- The last scraps of snow are easy to hit, and they come off whole.
+- Snow is the same color everywhere, including around Praça da Matriz.
+- The snow pusher and the snow blower sit on the ground without sinking.
+
+## [0.4.0] - 2026-12-30 - Real snow
+
+Dumpsters that fill up, different kinds of snow, cold that freezes you solid and much more to do with friends.
+
+### New
+- Kinds of snow with different values: fluffy, trampled, sandy, packed and ice.
+- Backpack (I key) for snow, food, drinks and items.
+- Trade items with friends and share a cupboard in your homes.
+- Ground coffee for sale at Marlene's, so you can brew coffee at home.
+- The V key makes the snow you still have to clear glow.
+- Temperature in degrees, which changes the cold, and the weight and price of snow.
+- Health center: run out of warmth when playing solo and you wake up there, with a bill to pay.
+- Freezing in co-op: a friend thaws you out with a hot drink or a campfire.
+- Four flamethrower nozzles with different range and fuel use.
+- A permanent bonus for each of the 30 collectible objects.
+- Guide app on the phone, and tips the first time each situation comes up.
+- Friends and campfires on the map and the compass.
+- Vehicle dashboard with speed and blade position, and a roof light when the blade is working.
+
+### Changed
+- Dumpsters start empty. When one fills up, the Ice Factory swaps it and pays for the snow.
+- Walking on snow packs it down, which makes it harder to clear.
+- Snowballs use up the snow you are carrying.
+- Gas, food and drinks now belong to each player. Gas lasts longer and a refill only charges for what is missing.
+- Vehicle speeds adjusted to suit each type.
+
+### Fixed
+- Tools stay in the characters' hands, and the push shovel no longer bobs up and down.
+- Friends' snowballs leave from the hand, not the head.
+- The police chase any player, and the siren stops when it is all over.
+- Rival sabotage dumps real piles of snow without damaging the ground.
+- The push shovel and the snow blower keep all the snow they remove.
+- Snow that floated inside an empty dumpster.
+
+## [0.3.0] - 2026-12-29 - The mountains
+
+Camp, fish, cook and find out what lies between the towns.
+
+### New
+- Camping with firewood, a campfire and a tent.
+- Houses for sale in the other towns.
+- Exploration: curious places, treasure, relics and rescues.
+- Fishing, and recipes for the campfire or the stove.
+- Requests from locals, daily goals and talents.
+- Grandpa's notebook and chapter 3 of the story.
+
+### Changed
+- The next day starts where you slept, not always at home.
+
+### Fixed
+- Locals and employees who appeared on top of each other in the middle of the map.
+
+## [0.2.0] - 2026-12-29 - Four towns
+
+The map got bigger, and now you can play with friends.
+
+### New
+- Co-op for up to 4 players.
+- Three new towns on one continuous map, with highways to reopen.
+- A rival company, Gelo Fino, with sabotage on both sides.
+- Police, chases and fines.
+- Snowballs, a flamethrower and slippery ice.
+- Furnished interiors and a hockey arena.
+- Finds hidden in the deep snow.
+- Choice of difficulty and map size.
+
+### Changed
+- New horns for the vehicles.
+- A sparkle on the snow replaces the yellow beam that marked objects.
+
+### Fixed
+- Shaky camera.
+
+## [0.1.0] - 2026-12-29 - Grandpa's spoon
+
+The first playable version.
+
+### New
+- Snow that deforms, contracts, tools, containers, clothes and upgrades.
+- Pinhal da Serra Branca, with its locals and missions.
+- Vehicles, staff, properties and lost objects to collect.
+- Snowmen.
+- Phone, shops, end-of-day report and saved games.
+- Art, sound and music made for the game.
