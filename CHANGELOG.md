@@ -2,6 +2,26 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.7.0] - 2026-12-30 - Pronto para a Steam
+
+Convites pela Steam, conquistas no perfil e o jogo inteiro em inglês.
+
+### Novo
+- Cooperativo pela Steam: abra a partida e convide pela lista de amigos, sem endereço e sem mexer no roteador.
+- Dá para entrar na partida de um amigo pela lista dele na Steam ou por "Jogar com amigos".
+- O jogo inteiro em inglês, com a troca de idioma nas configurações. Na primeira vez ele segue o idioma da Steam ou do Windows.
+- Quem joga em português e quem joga em inglês podem jogar juntos.
+- Sete conquistas novas, 68 no total: boneco de neve, café, cooperativo, polícia e outras.
+- Cada conquista tem o seu desenho, no aviso e no telefone.
+- Quando o jogo é aberto pela Steam, as conquistas também abrem no perfil do jogador.
+
+### Mudou
+- Entrar numa partida grande mostra o progresso, em vez de parecer travado.
+- Dois jogadores com o mesmo nome agora ganham um número para não confundir.
+
+### Corrigido
+- As laterais dos blocos de neve não mostram mais listras na sombra.
+
 ## [0.6.1] - 2026-12-30 - A neve de antes
 
 A neve voltou ao estilo das primeiras versões, com bordas mais lisas, e os braços ganharam tamanho de gente.

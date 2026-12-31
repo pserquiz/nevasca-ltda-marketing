@@ -2,6 +2,26 @@
 
 Everything that changed in each version, newest first.
 
+## [0.7.0] - 2026-12-30 - Ready for Steam
+
+Steam invites, achievements on your profile and the whole game in English.
+
+### New
+- Co-op through Steam: open your game and invite people from your friends list, with no address and no router setup.
+- Join a friend's game from their entry in your Steam friends list or through "Play with friends".
+- The whole game in English, with a language switch in the settings. The first time, it follows the language of Steam or Windows.
+- People playing in Portuguese and in English can play together.
+- Seven new achievements, 68 in total: snowman, coffee, co-op, police and more.
+- Every achievement has its own drawing, in the notice and on the phone.
+- When the game is started from Steam, achievements also unlock on the player's profile.
+
+### Changed
+- Joining a big game shows its progress instead of looking frozen.
+- Two players with the same name now get a number, so nobody is confused.
+
+### Fixed
+- The sides of snow blocks no longer show stripes in the shade.
+
 ## [0.6.1] - 2026-12-30 - The snow we knew
 
 Snow is back to the style of the first versions, with smoother edges, and your arms are now human sized.
