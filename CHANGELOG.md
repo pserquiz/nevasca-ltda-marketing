@@ -2,6 +2,29 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.8.0] - 2026-12-31 - Gente de verdade
+
+Ninguém mais atravessa ninguém, e a polícia cresceu.
+
+### Novo
+- As pessoas são sólidas. Esbarrar rende uma reclamação, trombar correndo derruba, e quem fica no caminho dá licença.
+- Veículos não passam mais por cima de ninguém: devagar, param; depressa, muita gente pula para o lado, e quem não consegue voa para a neve, levanta e chama a polícia.
+- Seis viaturas em vez de uma: três em Pinhal e uma em cada outra cidade. Duas atendem o chamado, e uma terceira vem se você continuar aprontando.
+- Dois policiais novos, colegas da Brenda.
+- Melhoria "Caçamba reforçada", no Seu Ivo: até duas vezes e meia mais espaço nas caçambas dos locais.
+- Bolas de neve jogadas na caçamba enchem a caçamba.
+
+### Mudou
+- A tecla V agora faz a neve que falta piscar em roxo por menos de um segundo.
+- Policiais contornam casas e veículos, cercam pelos lados e vão até onde viram você pela última vez.
+- Bola de neve na cara deixa o policial mais lento por um instante.
+- No cooperativo, cada procurado tem a sua própria perseguição.
+- A caçamba mostra os primeiros quilos com casa decimal.
+
+### Corrigido
+- A polícia só prende quando encosta em você, e nunca através de uma parede.
+- Com o caixa vazio a multa é cobrada mesmo assim, e a empresa fica devendo.
+
 ## [0.7.0] - 2026-12-30 - Pronto para a Steam
 
 Convites pela Steam, conquistas no perfil e o jogo inteiro em inglês.

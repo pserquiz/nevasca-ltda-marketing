@@ -2,6 +2,29 @@
 
 Everything that changed in each version, newest first.
 
+## [0.8.0] - 2026-12-31 - Solid people
+
+Nobody walks through anybody anymore, and the police force has grown.
+
+### New
+- People are solid. Bump into someone and they complain, run into them and they fall over, and whoever is in the way steps aside.
+- Vehicles no longer drive through people: slow ones stop; with fast ones, many people jump aside, and those who can't fly into the snow, get up and call the police.
+- Six patrol cars instead of one: three in Pinhal and one in each other town. Two answer a call, and a third comes if you keep misbehaving.
+- Two new officers, Brenda's colleagues.
+- "Reinforced dumpster" upgrade at Ivo's: up to two and a half times more room in the dumpsters at the sites.
+- Snowballs thrown into a dumpster fill it up.
+
+### Changed
+- The V key now makes the remaining snow flash purple for less than a second.
+- Officers go around houses and vehicles, close in from the sides and head for where they last saw you.
+- A snowball in the face slows an officer down for a moment.
+- In co-op, every wanted player gets their own chase.
+- Dumpsters show the first few kilos with a decimal.
+
+### Fixed
+- The police only arrest you when they touch you, and never through a wall.
+- With no money, the fine is charged anyway and the company goes into debt.
+
 ## [0.7.0] - 2026-12-30 - Ready for Steam
 
 Steam invites, achievements on your profile and the whole game in English.
