@@ -2,6 +2,19 @@
 
 Everything that changed in each version, newest first.
 
+## [0.9.1] - 2026-12-31 - Frolic achievements
+
+The fun in Frolic Square now earns achievements too.
+
+### New
+- Eight new achievements, from your first cannon flight to the full album. If the moment is already in your album, you get the achievement when you open your saved game.
+- Seventeen new residents stroll through the streets of Pinhal, the Valley, Icy Harbor and the mining village, each with a name, clothes and things to say.
+
+### Fixed
+- Changing the language or another setting rebuilt the whole screen and could freeze the host's game. Now only what you change is changed.
+- The bandstand instruments were invisible until somebody played them. Now each one waits on its stand, over a coloured mat.
+- The town emptied as you hired, because only job seekers walked the streets. The new residents stay.
+
 ## [0.9.0] - 2026-12-31 - Frolic Square
 
 Pinhal has a whole square just for fooling around, alone or with friends.

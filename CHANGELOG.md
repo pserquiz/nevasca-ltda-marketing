@@ -2,6 +2,19 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.9.1] - 2026-12-31 - Conquistas da folia
+
+As brincadeiras da Praça da Folia agora também valem conquistas.
+
+### Novo
+- Oito conquistas novas, da primeira viagem de canhão ao álbum completo. Quem já tem o momento no álbum recebe a conquista ao abrir o jogo salvo.
+- Dezessete moradores novos passeiam pelas ruas de Pinhal, do Vale, de Porto Gelado e da vila da mina, cada um com nome, roupa e conversa.
+
+### Corrigido
+- Trocar o idioma ou outra configuração refazia a tela inteira e podia travar o jogo de quem era anfitrião. Agora só muda o que você mudou.
+- Os instrumentos do coreto eram invisíveis até alguém tocar. Agora cada um espera no seu suporte, sobre um tapete colorido.
+- A cidade ficava vazia conforme você contratava, porque só os candidatos a funcionário andavam pelas ruas. Os moradores novos ficam.
+
 ## [0.9.0] - 2026-12-31 - Praça da Folia
 
 Pinhal ganhou uma praça inteira só para fazer bobagem, sozinho ou com amigos.
