@@ -2,6 +2,28 @@
 
 Everything that changed in each version, newest first.
 
+## [0.9.0] - 2026-12-31 - Frolic Square
+
+Pinhal has a whole square just for fooling around, alone or with friends.
+
+### New
+- Frolic Square, between the main street and the church, with a game booth, tokens, prizes and an album of 28 moments.
+- Human cannon: climb in, aim and fly. There are three targets around town and a record to beat.
+- A big snowball that grows as you push it. It knocks down bowling penguins and townsfolk, becomes a giant snowman when two of them meet, and can be sold at the Ice Factory.
+- Gestures and dances on the X key. Dances are contagious to anyone nearby, and the conga line walks off through town.
+- Twelve object disguises on the Z key. Stand still and you fool even the police.
+- Pick up and throw townsfolk, chickens and friends with the F key.
+- Five runaway chickens to take back to the coop every day. Holding one slows your fall.
+- A bandstand with accordion, zabumba drum, triangle and fife: each person plays one, and the music fills out.
+- A snowball war against the Recess Gang and an impostor hunt, for one person or more.
+- Hide-and-seek with disguises, for two people or more.
+- Rides on top of a friend's vehicle.
+- Nine save slots instead of three. The games you already have stay where they were.
+- A frozen pole with a sign that says not to lick it.
+
+### Changed
+- The Guide, the pause screen and the map show the square and the new keys.
+
 ## [0.8.0] - 2026-12-31 - Solid people
 
 Nobody walks through anybody anymore, and the police force has grown.

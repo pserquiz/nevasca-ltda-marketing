@@ -2,6 +2,28 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.9.0] - 2026-12-31 - Praça da Folia
+
+Pinhal ganhou uma praça inteira só para fazer bobagem, sozinho ou com amigos.
+
+### Novo
+- Praça da Folia, entre a rua principal e a igreja, com barraca de jogos, fichas, prêmios e um álbum de 28 momentos.
+- Canhão humano: entre, mire e voe. Há três alvos espalhados pela cidade e um recorde para bater.
+- Bolão de neve que cresce enquanto você empurra. Ele derruba pinguins de boliche e moradores, vira boneco gigante quando dois se encontram e pode ser vendido na Fábrica de Gelo.
+- Gestos e danças na tecla X. As danças contagiam quem está por perto, e o trenzinho sai andando pela cidade.
+- Doze fantasias de objeto na tecla Z. Parado, você engana até a polícia.
+- Pegar no colo e arremessar moradores, galinhas e amigos com a tecla F.
+- Cinco galinhas fujonas para levar de volta ao galinheiro todo dia. Segurar uma delas deixa a queda mais lenta.
+- Coreto com sanfona, zabumba, triângulo e pífano: cada pessoa toca um, e a música vai se completando.
+- Guerra de bolas contra a Turma do Recreio e caça aos impostores, para uma pessoa ou mais.
+- Esconde-esconde com fantasias, para duas pessoas ou mais.
+- Carona em cima do veículo de um amigo.
+- Nove espaços para jogos salvos, em vez de três. Os jogos que você já tem continuam onde estavam.
+- Um poste congelado com uma placa que diz para não lamber.
+
+### Mudou
+- O Guia, a pausa e o mapa mostram a praça e as teclas novas.
+
 ## [0.8.0] - 2026-12-31 - Gente de verdade
 
 Ninguém mais atravessa ninguém, e a polícia cresceu.
