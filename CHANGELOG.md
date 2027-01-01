@@ -2,6 +2,22 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.11.0] - 2027-01-01 - Portas e fechaduras
+
+Uma versão de bastidores: seus invernos ganharam cópias de segurança e as partidas com amigos ficaram mais protegidas.
+
+### Novo
+- Cópia de segurança dos saves. Se o arquivo de uma partida for danificado, o jogo volta sozinho para a cópia mais recente e avisa.
+- O anfitrião pode tirar alguém da partida pelo menu de pausa. A pessoa só volta se a partida for fechada e aberta de novo.
+- Enviar opinião, no menu e na pausa: conte um problema ou uma ideia e mande pelo seu e-mail. Nada é enviado sozinho.
+
+### Mudou
+- No cooperativo, cada computador confere tudo o que chega dos outros antes de obedecer.
+- Quando não dá para salvar, por falta de espaço no disco, o jogo avisa e mantém o save anterior.
+
+### Corrigido
+- Um save danificado aparecia como slot vazio e podia ser coberto por um jogo novo.
+
 ## [0.10.0] - 2026-12-31 - Pinguins e procurados
 
 A polícia agora joga limpo: investiga, perde você de vista, cansa e passa frio. E as galinhas da praça viraram pinguins.

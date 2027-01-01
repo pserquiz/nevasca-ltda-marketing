@@ -2,6 +2,22 @@
 
 Everything that changed in each version, newest first.
 
+## [0.11.0] - 2027-01-01 - Doors and locks
+
+A behind-the-scenes release: your winters now have backups, and playing with friends is better protected.
+
+### New
+- Save backups. If a save file gets damaged, the game goes back to the latest copy by itself and tells you.
+- The host can remove someone from the session in the pause menu. They can only come back if the session is closed and opened again.
+- Send feedback, in the main menu and the pause menu: tell us about a problem or an idea from your own e-mail. Nothing is sent by itself.
+
+### Changed
+- In co-op, each computer checks everything that arrives from the others before acting on it.
+- When the disk is full and the game cannot save, it tells you and keeps the previous save.
+
+### Fixed
+- A damaged save looked like an empty slot and could be replaced by a new game.
+
 ## [0.10.0] - 2026-12-31 - Penguins and wanted posters
 
 The police now play fair: they investigate, lose sight of you, get tired and get cold. And the chickens in the square are now penguins.
