@@ -2,6 +2,25 @@
 
 Everything that changed in each version, newest first.
 
+## [0.10.0] - 2026-12-31 - Penguins and wanted posters
+
+The police now play fair: they investigate, lose sight of you, get tired and get cold. And the chickens in the square are now penguins.
+
+### New
+- Arrest zone: a circle around the officer. Staying inside fills the arrest bar, leaving empties it.
+- Wanted: once you're out of sight, the police stop running after you and search the last place they saw someone.
+- Officers feel the cold. The snowflake above the cap grows with time, with the snow and with every snowball. Once it's full, the officer turns into a block of ice for ten seconds.
+- Hopping through deep snow: walking and pressing Space takes you further than wading, and faster than the police.
+- Five runaway penguins that waddle about and escape by sliding on their bellies, with an igloo, a call of their own, a disguise and a dance.
+- Two achievements: Uniformed Popsicle and Perfect Crime.
+
+### Changed
+- When someone calls the police, the patrol car drives to the scene of the crime. If you've already left and nobody saw you, it doesn't know where to go.
+- Officers never run faster than you, get tired after ten seconds and need to catch their breath.
+- Deep snow slows everyone down. Patrol cars crawl through low snow and stop at a blocked road, an officer on foot gets very slow, and so do you.
+- The land beside blocked highways is now as deep in snow as the road itself, from the asphalt to the mountains. You can no longer reach other towns by going around the block. When you clear a stretch, its sides settle too.
+- The chickens have left the square and the Valley. Miss Ema's henhouse is now Miss Ema's Penguin House. What you already had in your album still counts.
+
 ## [0.9.1] - 2026-12-31 - Frolic achievements
 
 The fun in Frolic Square now earns achievements too.

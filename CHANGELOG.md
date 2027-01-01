@@ -2,6 +2,25 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.10.0] - 2026-12-31 - Pinguins e procurados
+
+A polícia agora joga limpo: investiga, perde você de vista, cansa e passa frio. E as galinhas da praça viraram pinguins.
+
+### Novo
+- Zona de prisão: um círculo em volta do policial. Ficar dentro enche a barra de prisão, sair esvazia.
+- Procurado: fora da vista da polícia, ela para de correr atrás de você e vasculha o último lugar onde viu alguém.
+- Policiais sentem frio. O floco em cima do quepe cresce com o tempo, com a neve e com cada bola de neve. Cheio, o policial vira um bloco de gelo por dez segundos.
+- Pulos na neve funda: andar e apertar Espaço leva você mais longe do que caminhar, e mais rápido do que a polícia.
+- Cinco pinguins fujões, que andam gingando e escapam deslizando de barriga, com iglu, grito próprio, fantasia e dança.
+- Duas conquistas: Picolé de farda e Crime perfeito.
+
+### Mudou
+- Quando alguém chama a polícia, a viatura vai até o lugar do crime. Se você já foi embora e ninguém viu, ela não sabe para onde ir.
+- Policiais nunca correm mais do que você, cansam depois de dez segundos e precisam recuperar o fôlego.
+- Neve funda segura todo mundo. Viaturas se arrastam na neve baixa e param na estrada bloqueada, o policial a pé fica bem lento, e você também.
+- As laterais das rodovias bloqueadas têm a mesma altura de neve da pista, do asfalto até a montanha. Não dá mais para chegar às outras cidades contornando o bloqueio. Ao limpar um trecho, as laterais dele baixam junto.
+- As galinhas saíram da praça e do Vale. O Galinheiro da Dona Ema agora é o Pinguinário da Dona Ema. O que você já tinha no álbum continua valendo.
+
 ## [0.9.1] - 2026-12-31 - Conquistas da folia
 
 As brincadeiras da Praça da Folia agora também valem conquistas.
