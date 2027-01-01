@@ -2,6 +2,18 @@
 
 Everything that changed in each version, newest first.
 
+## [0.11.1] - 2027-01-01 - Straight to the studio
+
+The news now shows up inside the game, and sending feedback is one button away.
+
+### New
+- After an update, the game opens showing what changed, with a list of earlier versions. It is also under What's new, in the menu.
+
+### Changed
+- Send feedback now goes straight from the game, without opening your e-mail program. Nothing leaves until you press Send.
+- You can leave an e-mail address if you want an answer. It is optional.
+- If sending fails or you close the window, your text stays there until you close the game.
+
 ## [0.11.0] - 2027-01-01 - Doors and locks
 
 A behind-the-scenes release: your winters now have backups, and playing with friends is better protected.

@@ -2,6 +2,18 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.11.1] - 2027-01-01 - Carta direta
+
+As novidades agora aparecem dentro do jogo, e mandar uma opinião ficou a um botão de distância.
+
+### Novo
+- Depois de atualizar, o jogo abre mostrando o que mudou, com a lista das versões anteriores. Também fica em Novidades, no menu.
+
+### Mudou
+- Enviar opinião agora envia direto do jogo, sem abrir o seu programa de e-mail. Nada sai sem você apertar Enviar.
+- Dá para deixar um e-mail, se quiser resposta. É opcional.
+- Se o envio falhar ou a janela for fechada, o texto continua lá até você fechar o jogo.
+
 ## [0.11.0] - 2027-01-01 - Portas e fechaduras
 
 Uma versão de bastidores: seus invernos ganharam cópias de segurança e as partidas com amigos ficaram mais protegidas.
