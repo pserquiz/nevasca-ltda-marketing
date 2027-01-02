@@ -2,6 +2,13 @@
 
 Everything that changed in each version, newest first.
 
+## [0.11.2] - 2027-01-01 - All in the open
+
+A small update, so you know what happens to the feedback you send.
+
+### New
+- The game's privacy policy is one click away, on the Send feedback screen.
+
 ## [0.11.1] - 2027-01-01 - Straight to the studio
 
 The news now shows up inside the game, and sending feedback is one button away.

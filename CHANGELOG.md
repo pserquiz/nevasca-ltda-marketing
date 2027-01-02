@@ -2,6 +2,13 @@
 
 Tudo o que mudou em cada versão, da mais nova para a mais antiga.
 
+## [0.11.2] - 2027-01-01 - Tudo às claras
+
+Uma atualização pequena, para você saber o que acontece com as opiniões que envia.
+
+### Novo
+- A política de privacidade do jogo está a um clique, na tela de Enviar opinião.
+
 ## [0.11.1] - 2027-01-01 - Carta direta
 
 As novidades agora aparecem dentro do jogo, e mandar uma opinião ficou a um botão de distância.
